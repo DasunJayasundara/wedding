@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Cinzel:wght@400;500;600;700&family=Great+Vibes&family=Noto+Sans+Sinhala:wght@300;400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ivory: #fdf8f0;
+  --cream: #f5ead8;
+  --gold: #c9a84c;
+  --gold-light: #e8c96a;
+  --gold-dark: #a07830;
+  --maroon: #8b1a1a;
+  --maroon-dark: #5c0f0f;
+  --maroon-light: #b52020;
+  --brown: #6b5a3e;
+  --brown-dark: #2c1810;
+  --brown-light: #9b8060;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--ivory);
+  color: var(--brown-dark);
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-cinzel { font-family: 'Cinzel', serif; }
+.font-great-vibes { font-family: 'Great Vibes', cursive; }
+.font-cormorant { font-family: 'Cormorant Garamond', Georgia, serif; }
+.font-sinhala { font-family: 'Noto Sans Sinhala', sans-serif; }
+
+.ornament-divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  justify-content: center;
+  margin: 16px 0;
+}
+
+.ornament-divider::before,
+.ornament-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(to right, transparent, var(--gold), transparent);
+  max-width: 120px;
+}
+
+.lotus-bg {
+  background: linear-gradient(180deg, #fdf8f0 0%, #f5ead8 50%, #fdf8f0 100%);
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--ivory); }
+::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 3px; }
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes petal-fall {
+  0% { transform: translateY(-20px) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(100vh) rotate(360deg); opacity: 0; }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+.invitation-input {
+  background: rgba(253, 248, 240, 0.8);
+  border: 1px solid var(--gold);
+  border-radius: 4px;
+  padding: 10px 14px;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 16px;
+  color: var(--brown-dark);
+  width: 100%;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.invitation-input:focus {
+  outline: none;
+  border-color: var(--gold-dark);
+  box-shadow: 0 0 0 3px rgba(201, 168, 76, 0.15);
+}
+
+.invitation-input::placeholder {
+  color: var(--brown-light);
+}
