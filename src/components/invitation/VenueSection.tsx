@@ -23,13 +23,11 @@ export default function VenueSection() {
           <p className="font-cinzel text-xs tracking-widest uppercase mb-3" style={{ color: '#c9a84c' }}>
             Venue
           </p>
-          <h2 className="font-great-vibes text-4xl md:text-5xl mb-3" style={{ color: '#8b1a1a' }}>
+          <h2 className="font-great-vibes text-4xl md:text-5xl mb-3" style={{ color: '#a07820' }}>
             The Grand Walawwa
           </h2>
-          <div className="ornament-divider">
-            <span style={{ color: '#c9a84c' }}>✦</span>
-          </div>
-          <p className="font-cormorant text-xl mt-3" style={{ color: '#6b5a3e' }}>
+          <div className="my-4 h-px" style={{ background: 'rgba(201,168,76,0.3)' }} />
+          <p className="font-cormorant text-xl" style={{ color: '#6b5a3e' }}>
             Sapphire Hall
           </p>
           <p className="font-cormorant text-lg" style={{ color: '#9b8060' }}>
@@ -76,8 +74,8 @@ export default function VenueSection() {
             className="flex items-center justify-center gap-2 py-3 px-4 rounded font-cormorant text-base tracking-wide transition-all"
             style={{
               background: 'transparent',
-              color: '#8b1a1a',
-              border: '1px solid #8b1a1a',
+              color: '#a07820',
+              border: '1px solid rgba(201,168,76,0.5)',
               textDecoration: 'none',
             }}
           >

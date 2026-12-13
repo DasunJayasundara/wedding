@@ -80,10 +80,10 @@ export default function RSVPForm({ guest, existingRsvp }: RSVPFormProps) {
         >
           {status === 'accepted' ? '💍' : '🙏'}
         </motion.div>
-        <h3 className="font-great-vibes text-4xl mb-4" style={{ color: '#8b1a1a' }}>
+        <h3 className="font-great-vibes text-4xl mb-4" style={{ color: '#a07820' }}>
           {status === 'accepted' ? 'We are delighted!' : 'Thank you'}
         </h3>
-        <p className="font-cormorant text-lg mb-2" style={{ color: '#6b5a3e' }}>
+        <p className="font-cormorant text-lg mb-2" style={{ color: '#9b8060' }}>
           {status === 'accepted'
             ? `We look forward to celebrating with you${confirmedCount > 1 ? ` and your ${confirmedCount - 1} guest${confirmedCount > 2 ? 's' : ''}` : ''}.`
             : 'We understand and will miss your presence on our special day.'}
@@ -112,7 +112,7 @@ export default function RSVPForm({ guest, existingRsvp }: RSVPFormProps) {
                 a.click()
               }}
               className="px-6 py-3 rounded font-cormorant text-base tracking-wide transition-all"
-              style={{ background: 'transparent', color: '#8b1a1a', border: '1px solid #8b1a1a' }}
+              style={{ background: 'transparent', color: '#a07820', border: '1px solid #c9a84c' }}
             >
               📥 Download Calendar File
             </button>
@@ -143,7 +143,7 @@ export default function RSVPForm({ guest, existingRsvp }: RSVPFormProps) {
     <form onSubmit={handleSubmit} className="space-y-6">
       {isUpdate && (
         <div className="text-center p-3 rounded" style={{ background: 'rgba(201,168,76,0.1)', border: '1px solid rgba(201,168,76,0.3)' }}>
-          <p className="font-cormorant text-sm" style={{ color: '#6b5a3e' }}>
+          <p className="font-cormorant text-sm" style={{ color: '#9b8060' }}>
             You have already submitted an RSVP. You may update it below.
           </p>
         </div>
@@ -165,11 +165,11 @@ export default function RSVPForm({ guest, existingRsvp }: RSVPFormProps) {
               onClick={() => setStatus(value as 'accepted' | 'declined')}
               className="p-4 rounded text-center transition-all font-cormorant text-base"
               style={{
-                border: status === value ? '2px solid #8b1a1a' : '1px solid #c9a84c',
+                border: status === value ? '2px solid #c9a84c' : '1px solid rgba(201,168,76,0.4)',
                 background: status === value
-                  ? 'linear-gradient(135deg, rgba(139,26,26,0.1), rgba(139,26,26,0.05))'
+                  ? 'linear-gradient(135deg, rgba(201,168,76,0.15), rgba(201,168,76,0.08))'
                   : 'rgba(253,248,240,0.8)',
-                color: status === value ? '#8b1a1a' : '#6b5a3e',
+                color: status === value ? '#a07820' : '#9b8060',
               }}
             >
               <div className="text-2xl mb-1">{emoji}</div>
@@ -200,9 +200,9 @@ export default function RSVPForm({ guest, existingRsvp }: RSVPFormProps) {
                     onClick={() => handleCountChange(n)}
                     className="w-10 h-10 rounded font-cinzel font-medium transition-all"
                     style={{
-                      border: confirmedCount === n ? '2px solid #8b1a1a' : '1px solid #c9a84c',
-                      background: confirmedCount === n ? '#8b1a1a' : 'transparent',
-                      color: confirmedCount === n ? 'white' : '#6b5a3e',
+                      border: confirmedCount === n ? '2px solid #c9a84c' : '1px solid rgba(201,168,76,0.4)',
+                      background: confirmedCount === n ? '#a07820' : 'transparent',
+                      color: confirmedCount === n ? '#fdf6e3' : '#9b8060',
                     }}
                   >
                     {n}
@@ -235,7 +235,7 @@ export default function RSVPForm({ guest, existingRsvp }: RSVPFormProps) {
         style={{
           background: submitting || !status
             ? '#9b8060'
-            : 'linear-gradient(135deg, #8b1a1a, #5c0f0f)',
+            : 'linear-gradient(135deg, #a07820, #c9a84c)',
           color: 'white',
           border: 'none',
           letterSpacing: '0.15em',

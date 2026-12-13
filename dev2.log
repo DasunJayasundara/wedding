@@ -1,0 +1,23 @@
+
+> wedding-invitation@0.1.0 dev
+> next dev
+
+▲ Next.js 16.5.1 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.1.212:3000
+- Environments: .env.local
+✓ Ready in 1458ms
+✓ Running next.config.ts took 73ms
+
+ GET /admin/dashboard 200 in 750ms (next.js: 424ms, application-code: 326ms)
+ GET /api/guests?search= 500 in 7.4s (next.js: 169ms, application-code: 7.3s)
+ GET /api/notifications/stats 200 in 7.3s (next.js: 81ms, application-code: 7.2s)
+ GET /api/guests?search= 500 in 7.1s (next.js: 3ms, application-code: 7.1s)
+ GET /api/notifications/stats 200 in 7.1s (next.js: 5ms, application-code: 7.1s)
+ POST /api/guests 500 in 67ms (next.js: 5ms, application-code: 63ms)
+ GET /admin/dashboard 200 in 81ms (next.js: 5ms, application-code: 76ms)
+ GET /api/guests?search= 500 in 7.2s (next.js: 5ms, application-code: 7.2s)
+ GET /api/notifications/stats 200 in 7.3s (next.js: 6ms, application-code: 7.3s)
+ GET /api/guests?search= 500 in 7.1s (next.js: 3ms, application-code: 7.1s)
+ GET /api/notifications/stats 200 in 7.1s (next.js: 5ms, application-code: 7.1s)
+[?25h
